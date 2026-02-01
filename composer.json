@@ -1,5 +1,6 @@
 {
     "name": "letsinnovate-io/staticsite-php",
+    "version": "1.0.0",
     "description": "A lightweight PHP framework for building static-like marketing websites with Twig templating and dynamic capabilities",
     "type": "library",
     "keywords": ["php", "framework", "static-site", "twig", "marketing-website"],
